@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\userdatacall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:userdatacall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\studentdatacall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:studentdatacall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\entity\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:entity\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\helper\\userhelper\\usernamewisesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:helper\\userhelper\\usernamewisesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\paymentdatacall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:paymentdatacall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\entity\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:entity\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\helper\\paymenthelper\\amountwisesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:helper\\paymenthelper\\amountwisesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\employeedatacall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:employeedatacall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\helper\\studhelper\\namewisesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:helper\\studhelper\\namewisesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\entity\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:entity\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\helper\\emplhelper\\empsalarywisesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:helper\\emplhelper\\empsalarywisesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\helper\\emplhelper\\empnamewisesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:helper\\emplhelper\\empnamewisesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|c:\\users\\snehal anmol tirpude\\onedrive\\desktop\\csharplanguagenew\\sortedsetcollectioncode\\helper\\studhelper\\idwisesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1199FE28-BB39-5017-5A64-A0C7B3067062}|SortedSetCollectionCode.csproj|solutionrelative:helper\\studhelper\\idwisesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserDataCall.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\UserDataCall.cs",
+              "RelativeDocumentMoniker": "UserDataCall.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\UserDataCall.cs",
+              "RelativeToolTip": "UserDataCall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T09:56:23.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsernameWiseSort.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Helper\\UserHelper\\UsernameWiseSort.cs",
+              "RelativeDocumentMoniker": "Helper\\UserHelper\\UsernameWiseSort.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Helper\\UserHelper\\UsernameWiseSort.cs",
+              "RelativeToolTip": "Helper\\UserHelper\\UsernameWiseSort.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T09:55:06.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Entity\\User.cs",
+              "RelativeDocumentMoniker": "Entity\\User.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Entity\\User.cs",
+              "RelativeToolTip": "Entity\\User.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwBgAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T09:54:09.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PaymentDataCall.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\PaymentDataCall.cs",
+              "RelativeDocumentMoniker": "PaymentDataCall.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\PaymentDataCall.cs",
+              "RelativeToolTip": "PaymentDataCall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T09:30:52.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AmountWiseSort.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Helper\\PaymentHelper\\AmountWiseSort.cs",
+              "RelativeDocumentMoniker": "Helper\\PaymentHelper\\AmountWiseSort.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Helper\\PaymentHelper\\AmountWiseSort.cs",
+              "RelativeToolTip": "Helper\\PaymentHelper\\AmountWiseSort.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T09:27:13.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Entity\\Payment.cs",
+              "RelativeDocumentMoniker": "Entity\\Payment.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Entity\\Payment.cs",
+              "RelativeToolTip": "Entity\\Payment.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T09:17:10.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmpSalaryWiseSort.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Helper\\EmplHelper\\EmpSalaryWiseSort.cs",
+              "RelativeDocumentMoniker": "Helper\\EmplHelper\\EmpSalaryWiseSort.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Helper\\EmplHelper\\EmpSalaryWiseSort.cs",
+              "RelativeToolTip": "Helper\\EmplHelper\\EmpSalaryWiseSort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:59:52.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeeDataCall.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\EmployeeDataCall.cs",
+              "RelativeDocumentMoniker": "EmployeeDataCall.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\EmployeeDataCall.cs",
+              "RelativeToolTip": "EmployeeDataCall.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:48:19.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentDataCall.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\StudentDataCall.cs",
+              "RelativeDocumentMoniker": "StudentDataCall.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\StudentDataCall.cs",
+              "RelativeToolTip": "StudentDataCall.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:38:36.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmpNameWiseSort.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Helper\\EmplHelper\\EmpNameWiseSort.cs",
+              "RelativeDocumentMoniker": "Helper\\EmplHelper\\EmpNameWiseSort.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Helper\\EmplHelper\\EmpNameWiseSort.cs",
+              "RelativeToolTip": "Helper\\EmplHelper\\EmpNameWiseSort.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:32:17.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Entity\\Employee.cs",
+              "RelativeDocumentMoniker": "Entity\\Employee.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Entity\\Employee.cs",
+              "RelativeToolTip": "Entity\\Employee.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwBgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:16:33.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IdWiseSort.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Helper\\StudHelper\\IdWiseSort.cs",
+              "RelativeDocumentMoniker": "Helper\\StudHelper\\IdWiseSort.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Helper\\StudHelper\\IdWiseSort.cs",
+              "RelativeToolTip": "Helper\\StudHelper\\IdWiseSort.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:23:15.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NameWiseSort.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Helper\\StudHelper\\NameWiseSort.cs",
+              "RelativeDocumentMoniker": "Helper\\StudHelper\\NameWiseSort.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Helper\\StudHelper\\NameWiseSort.cs",
+              "RelativeToolTip": "Helper\\StudHelper\\NameWiseSort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:23:03.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Entity\\Student.cs",
+              "RelativeDocumentMoniker": "Entity\\Student.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Entity\\Student.cs",
+              "RelativeToolTip": "Entity\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:21:30.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Snehal anmol tirpude\\OneDrive\\Desktop\\CSharpLanguageNew\\SortedSetCollectionCode\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:20:04.592Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
