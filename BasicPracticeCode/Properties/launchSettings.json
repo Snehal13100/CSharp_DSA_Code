@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "BasicPracticeCode": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
